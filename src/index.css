@@ -1,0 +1,165 @@
+@import "tailwindcss";
+
+@theme {
+  /* Upgraded Royal Crimson & Metallic Saffron Gold — richer, warmer, appetizing SS brand theme */
+  --color-brand-red: #B81422;
+  --color-brand-red-bright: #D11B2B;
+  --color-brand-red-dark: #8B0D18;
+  --color-brand-red-deep: #5E070F;
+  --color-brand-gold: #F5C518;
+  --color-brand-gold-soft: #FDE047;
+  --color-brand-gold-rich: #D9A406;
+  --color-brand-obsidian: #110C0C;
+  --color-brand-charcoal: #1C1414;
+  --color-brand-cream: #FBF8F3;
+
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-slab: "Roboto Slab", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-padding-top: 80px;
+    background-color: #FBF8F3;
+  }
+
+  body {
+    overflow-x: clip;
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+/* Tactile fine grain texture helper (subtle analog print feel) */
+.texture-grain {
+  position: relative;
+}
+.texture-grain::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.055;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.88' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  mix-blend-mode: overlay;
+  z-index: 0;
+}
+
+/* Rich Royal Crimson Velvet texture for Navbar & Trust Bar */
+.bg-royal-red-texture {
+  background-color: #9E101D;
+  background-image:
+    radial-gradient(ellipse at 20% 0%, rgba(245, 197, 24, 0.14) 0%, transparent 48%),
+    radial-gradient(ellipse at 85% 100%, rgba(60, 4, 10, 0.55) 0%, transparent 55%),
+    repeating-linear-gradient(
+      -45deg,
+      rgba(255, 255, 255, 0.025) 0px,
+      rgba(255, 255, 255, 0.025) 1px,
+      transparent 1px,
+      transparent 7px
+    ),
+    linear-gradient(180deg, #B81422 0%, #920E1A 100%);
+}
+
+/* Artisanal warm parchment + faint heritage brick texture for light sections */
+.bg-brick-light {
+  background-color: #FBF7F1;
+  background-image:
+    radial-gradient(circle at 12% 18%, rgba(184, 20, 34, 0.04) 0%, transparent 42%),
+    radial-gradient(circle at 88% 82%, rgba(217, 164, 6, 0.06) 0%, transparent 45%),
+    linear-gradient(to right, rgba(139, 13, 24, 0.042) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(139, 13, 24, 0.042) 1px, transparent 1px),
+    linear-gradient(to right, rgba(139, 13, 24, 0.022) 1px, transparent 1px),
+    url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='p'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.95' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23p)' opacity='0.028'/%3E%3C/svg%3E");
+  background-size: auto, auto, 80px 40px, 80px 40px, 40px 40px, 180px 180px;
+  background-position: 0 0, 0 0, 0 0, 0 0, 40px 20px, 0 0;
+}
+
+/* Soft linen warm cream texture for Menu section */
+.bg-linen-warm {
+  background-color: #FFFDF9;
+  background-image:
+    radial-gradient(circle at 50% 0%, rgba(184, 20, 34, 0.045) 0%, transparent 50%),
+    repeating-linear-gradient(
+      0deg,
+      rgba(139, 13, 24, 0.015) 0px,
+      rgba(139, 13, 24, 0.015) 1px,
+      transparent 1px,
+      transparent 28px
+    ),
+    repeating-linear-gradient(
+      90deg,
+      rgba(139, 13, 24, 0.012) 0px,
+      rgba(139, 13, 24, 0.012) 1px,
+      transparent 1px,
+      transparent 28px
+    );
+}
+
+/* Deep Royal Crimson Damask + Spice Pattern for "Our Speciality" section */
+.bg-crimson-pattern {
+  background-color: #8F0D19;
+  background-image:
+    radial-gradient(circle at 18% 20%, rgba(245, 197, 24, 0.16) 0%, transparent 45%),
+    radial-gradient(circle at 82% 85%, rgba(64, 5, 10, 0.72) 0%, transparent 55%),
+    url("data:image/svg+xml,%3Csvg width='110' height='110' viewBox='0 0 110 110' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23F5C518' stroke-opacity='0.10' stroke-width='1.15'%3E%3Cpath d='M55 10L68 30L55 50L42 30z'/%3E%3Ccircle cx='55' cy='30' r='5'/%3E%3Ccircle cx='20' cy='20' r='8'/%3E%3Cpath d='M20 8v4M20 28v4M8 20h4M28 20h4'/%3E%3Cpath d='M78 78c6-11 18-11 24 0'/%3E%3Cpath d='M84 74c2-4 10-4 12 0'/%3E%3Ccircle cx='24' cy='84' r='4'/%3E%3Cpath d='M24 72v24M12 84h24M15.5 75.5l17 17M32.5 75.5l-17 17'/%3E%3C/g%3E%3C/svg%3E"),
+    linear-gradient(155deg, #B41322 0%, #8E0C18 52%, #680710 100%);
+}
+
+/* Brushed Obsidian Slate + Subtle Ember Glow for Bucket Builder & Footer */
+.bg-obsidian-texture {
+  background-color: #110B0B;
+  background-image:
+    radial-gradient(circle at 12% 0%, rgba(184, 20, 34, 0.28) 0%, transparent 45%),
+    radial-gradient(circle at 88% 100%, rgba(245, 197, 24, 0.11) 0%, transparent 46%),
+    url("data:image/svg+xml,%3Csvg width='48' height='48' viewBox='0 0 48 48' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M24 0L48 24L24 48L0 24z' fill='none' stroke='%23F5C518' stroke-opacity='0.04' stroke-width='0.9'/%3E%3C/svg%3E"),
+    url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='o'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23o)' opacity='0.045'/%3E%3C/svg%3E");
+}
+
+/* Metallic Saffron Gold button gradient matching the official logo */
+.btn-gold-metallic {
+  background: linear-gradient(180deg, #FDE047 0%, #F5C518 55%, #DFAC09 100%);
+  color: #160F0F;
+  box-shadow: 0 8px 24px rgba(217, 164, 6, 0.30), inset 0 1px 0 rgba(255, 255, 255, 0.55);
+}
+.btn-gold-metallic:hover {
+  background: linear-gradient(180deg, #FFFFFF 0%, #FDE047 100%);
+  color: #110B0B;
+}
+
+/* Hide scrollbars cleanly for horizontal pill strips */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Subtle decorative heritage corner brackets */
+.heritage-frame {
+  position: relative;
+}
+.heritage-frame::before,
+.heritage-frame::after {
+  content: "";
+  position: absolute;
+  width: 30px;
+  height: 30px;
+  pointer-events: none;
+}
+.heritage-frame::before {
+  top: -1px;
+  left: -1px;
+  border-top: 4px solid #B81422;
+  border-left: 4px solid #B81422;
+  border-top-left-radius: 18px;
+}
+.heritage-frame::after {
+  bottom: -1px;
+  right: -1px;
+  border-bottom: 4px solid #D9A406;
+  border-right: 4px solid #D9A406;
+  border-bottom-right-radius: 18px;
+}
