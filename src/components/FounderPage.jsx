@@ -46,93 +46,175 @@ export default function FounderPage({ onBackHome, onOpenMenu, onOpenBuckets }) {
 
   return (
     <div className="min-h-screen bg-[#FBF8F3]">
-      {/* 1. Royal Obsidian & Crimson Founder Hero */}
+      {/* 1. Royal Hyderabadi Arch & Obsidian Founder Hero */}
       <section className="bg-obsidian-texture text-white relative overflow-hidden border-b-4 border-[#F5C518]">
-        <div className="pointer-events-none absolute -top-24 right-1/4 w-[520px] h-[520px] rounded-full bg-[#B81422]/25 blur-[130px]" />
+        {/* Layered cinematic warm crimson & gold ambient stage lighting */}
+        <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_22%_45%,rgba(184,20,34,0.38)_0%,transparent_52%),radial-gradient(ellipse_at_80%_20%,rgba(245,197,24,0.14)_0%,transparent_48%),linear-gradient(125deg,rgba(17,11,11,0.2)_0%,rgba(94,7,15,0.35)_55%,rgba(17,11,11,0.92)_100%)]" />
+        {/* Delicate ornamental lattice overlay */}
+        <div
+          className="pointer-events-none absolute inset-0 opacity-[0.07]"
+          style={{
+            backgroundImage:
+              'radial-gradient(#F5C518 1px, transparent 1px), radial-gradient(#F5C518 1px, transparent 1px)',
+            backgroundSize: '36px 36px',
+            backgroundPosition: '0 0, 18px 18px',
+          }}
+        />
+        {/* Oversized whisper-subtle heritage year watermark */}
+        <div
+          aria-hidden="true"
+          className="pointer-events-none select-none hidden xl:block absolute -right-6 -bottom-14 font-display font-extrabold text-[260px] leading-none tracking-tighter text-[#F5C518]/[0.045]"
+        >
+          1998
+        </div>
 
-        <div className="w-full max-w-[1780px] mx-auto px-4 sm:px-6 lg:px-10 xl:px-14 py-10 sm:py-14 lg:py-20 relative z-10">
-          <button
-            type="button"
-            onClick={onBackHome}
-            className="inline-flex items-center gap-2 text-xs sm:text-sm font-bold text-[#FDE047] bg-white/10 hover:bg-[#9E101D] border border-[#F5C518]/40 px-4 py-2 rounded-full transition-colors cursor-pointer mb-8"
-          >
-            <ArrowLeft className="w-4 h-4" />
-            Back to Home
-          </button>
-
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 xl:gap-14 items-center">
-            {/* Left: Official Framed Founder Portrait */}
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.55 }}
-              className="lg:col-span-5 flex justify-center lg:justify-start"
+        <div className="w-full max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-10 xl:px-14 pt-6 pb-14 sm:pt-8 sm:pb-18 lg:py-16 relative z-10">
+          {/* Top Breadcrumb Bar */}
+          <div className="flex flex-wrap items-center justify-between gap-3 mb-8 lg:mb-10">
+            <button
+              type="button"
+              onClick={onBackHome}
+              className="inline-flex items-center gap-2 text-xs sm:text-sm font-bold text-[#FDE047] bg-white/8 hover:bg-[#9E101D] border border-[#F5C518]/35 px-4 py-2 rounded-full transition-colors cursor-pointer backdrop-blur-xs"
             >
-              <div className="relative w-full max-w-[420px]">
-                <div className="absolute -inset-3 rounded-[28px] bg-gradient-to-br from-[#F5C518]/40 via-[#B81422]/40 to-transparent blur-xl pointer-events-none" />
-                <div className="relative rounded-3xl p-2.5 bg-gradient-to-br from-[#F5C518] via-[#B81422] to-[#F5C518]/60 shadow-[0_24px_60px_rgba(0,0,0,0.65)]">
-                  <div className="overflow-hidden rounded-2xl bg-[#1A1212]">
+              <ArrowLeft className="w-4 h-4" />
+              Back to Home
+            </button>
+            <div className="hidden sm:inline-flex items-center gap-2 text-[11px] font-bold tracking-[0.2em] uppercase text-neutral-300">
+              <span className="w-6 h-[1px] bg-[#F5C518]/60" />
+              <span>Broadway, Chennai</span>
+              <span className="text-[#F5C518]">→</span>
+              <span>30+ Outlets</span>
+              <span className="w-6 h-[1px] bg-[#F5C518]/60" />
+            </div>
+          </div>
+
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 xl:gap-16 items-center">
+            {/* Left: Royal Hyderabadi Arched Portrait Presentation */}
+            <motion.div
+              initial={{ opacity: 0, y: 24 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.6 }}
+              className="lg:col-span-5 flex justify-center"
+            >
+              <div className="relative w-full max-w-[380px] sm:max-w-[420px]">
+                {/* Warm radiant backlight halo behind the arch */}
+                <div className="absolute -inset-6 rounded-t-full rounded-b-[40px] bg-gradient-to-b from-[#F5C518]/25 via-[#B81422]/40 to-transparent blur-2xl pointer-events-none" />
+
+                {/* Offset architectural gold ghost arch echo */}
+                <div className="hidden sm:block absolute -top-3.5 -right-3.5 bottom-6 left-6 rounded-t-full rounded-b-[32px] border border-[#F5C518]/35 pointer-events-none" />
+
+                {/* Main double-bezel royal arch frame */}
+                <div className="relative rounded-t-full rounded-b-[32px] p-2 bg-gradient-to-b from-[#FDE047] via-[#D9A406] to-[#8B0D18] shadow-[0_30px_70px_rgba(0,0,0,0.72)]">
+                  <div className="relative overflow-hidden rounded-t-full rounded-b-[26px] bg-[#A50C17] ring-1 ring-inset ring-white/20">
                     <img
                       src={FOUNDER_PROFILE.portrait}
                       alt={FOUNDER_PROFILE.name}
-                      className="w-full aspect-[4/5] object-cover object-top"
+                      className="w-full aspect-[4/5] object-cover object-top scale-[1.03]"
                     />
+                    {/* Seamless bottom velvet vignette melting jacket edge into card */}
+                    <div className="pointer-events-none absolute inset-x-0 bottom-0 h-32 bg-gradient-to-t from-[#14090A] via-[#14090A]/45 to-transparent" />
+                    <div className="pointer-events-none absolute inset-0 ring-1 ring-inset ring-[#F5C518]/30 rounded-t-full rounded-b-[26px]" />
+
+                    {/* Nameplate tucked seamlessly inside bottom vignette */}
+                    <div className="absolute inset-x-4 bottom-4 flex items-center justify-between gap-2">
+                      <span className="inline-flex items-center gap-1.5 bg-[#110B0B]/85 backdrop-blur-md border border-[#F5C518]/55 text-[#FDE047] text-[10px] sm:text-[10.5px] font-extrabold uppercase tracking-[0.16em] px-3.5 py-1.5 rounded-full shadow-lg">
+                        <Award className="w-3.5 h-3.5 shrink-0" />
+                        Chairman &amp; MD
+                      </span>
+                      <span className="bg-[#9E101D]/90 backdrop-blur-md border border-white/25 text-white text-[10px] font-extrabold uppercase tracking-[0.14em] px-3 py-1.5 rounded-full shadow-lg">
+                        Est. 1998
+                      </span>
+                    </div>
                   </div>
-                  <div className="mt-2.5 mb-1 text-center">
-                    <span className="inline-flex items-center gap-1.5 bg-[#110B0B] border border-[#F5C518]/60 text-[#FDE047] text-[11px] font-extrabold uppercase tracking-[0.18em] px-4 py-1.5 rounded-full">
-                      <Award className="w-3.5 h-3.5" />
-                      {FOUNDER_PROFILE.role}
-                    </span>
+                </div>
+
+                {/* Floating side credential chip */}
+                <div className="hidden sm:flex items-center gap-2 absolute -left-5 bottom-20 bg-[#180E0E]/95 backdrop-blur-md border border-[#F5C518]/60 rounded-2xl px-3.5 py-2.5 shadow-[0_14px_32px_rgba(0,0,0,0.55)]">
+                  <span className="w-8 h-8 rounded-full bg-[#F5C518] text-[#110B0B] flex items-center justify-center shrink-0">
+                    <Award className="w-4 h-4" />
+                  </span>
+                  <div className="leading-tight">
+                    <div className="text-[11px] font-extrabold text-[#FDE047]">Honoris Causa</div>
+                    <div className="text-[10px] text-neutral-300 font-medium">PhD • Colombo</div>
                   </div>
                 </div>
               </div>
             </motion.div>
 
-            {/* Right: Biography Lead & Stats */}
+            {/* Right: Regal Editorial Typography, Quote, Stats & Actions */}
             <motion.div
-              initial={{ opacity: 0, y: 20 }}
+              initial={{ opacity: 0, y: 24 }}
               animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.55, delay: 0.08 }}
-              className="lg:col-span-7"
+              transition={{ duration: 0.6, delay: 0.08 }}
+              className="lg:col-span-7 text-center lg:text-left"
             >
-              <span className="inline-block bg-[#9E101D] border border-[#F5C518]/50 text-[#FDE047] text-xs font-extrabold uppercase tracking-[0.2em] px-4 py-1.5 rounded-full mb-5">
-                Founder &amp; Chairman • Since 1998
-              </span>
+              <div className="inline-flex items-center gap-2 bg-[#9E101D]/90 border border-[#F5C518]/55 text-[#FDE047] text-[10.5px] sm:text-xs font-extrabold uppercase tracking-[0.22em] px-4 py-1.5 rounded-full shadow-lg mb-5">
+                <span className="w-1.5 h-1.5 rounded-full bg-[#FDE047]" />
+                Founder &amp; Visionary • Since 1998
+              </div>
 
-              <h1 className="font-display text-4xl sm:text-5xl xl:text-6xl font-extrabold leading-[1.06] text-white">
+              <h1 className="font-display text-4xl sm:text-5xl xl:text-[64px] font-extrabold leading-[1.04] tracking-tight text-white drop-shadow-[0_6px_24px_rgba(0,0,0,0.5)]">
                 {FOUNDER_PROFILE.name}
               </h1>
-              <p className="mt-2 font-slab text-[#F5C518] text-base sm:text-lg font-semibold">
-                {FOUNDER_PROFILE.company}
-              </p>
 
-              <p className="mt-5 text-neutral-200 text-base sm:text-lg leading-relaxed max-w-3xl">
+              {/* Delicate ornamental gold rule */}
+              <div className="flex items-center justify-center lg:justify-start gap-3 mt-4 mb-3">
+                <span className="h-[2px] w-14 bg-gradient-to-r from-[#F5C518] to-[#F5C518]/20 rounded-full" />
+                <span className="font-slab text-[#F5C518] text-sm sm:text-base font-semibold tracking-wide">
+                  {FOUNDER_PROFILE.company}
+                </span>
+              </div>
+
+              <p className="mt-4 text-neutral-200 text-base sm:text-lg leading-relaxed max-w-2xl mx-auto lg:mx-0">
                 {FOUNDER_PROFILE.lead}
               </p>
 
-              {/* Authentic blessing quote */}
-              <blockquote className="mt-6 bg-white/5 border-l-4 border-[#F5C518] rounded-r-2xl p-5 max-w-2xl">
-                <Quote className="w-5 h-5 text-[#F5C518] mb-1.5" />
-                <p className="font-display italic text-white/95 text-base sm:text-lg leading-relaxed">
+              {/* Elevated Glassmorphic Blessing Quote */}
+              <blockquote className="mt-7 relative bg-gradient-to-r from-white/[0.08] via-white/[0.04] to-transparent border border-white/10 border-l-4 border-l-[#F5C518] rounded-2xl p-5 sm:p-6 max-w-2xl mx-auto lg:mx-0 backdrop-blur-sm shadow-lg text-left">
+                <Quote className="w-6 h-6 text-[#F5C518]/80 mb-2" />
+                <p className="font-display italic text-white text-base sm:text-[19px] leading-relaxed">
                   {FOUNDER_PROFILE.blessing}
                 </p>
+                <div className="mt-2.5 text-[11px] font-bold uppercase tracking-[0.18em] text-[#F5C518]/85">
+                  — {FOUNDER_PROFILE.name}
+                </div>
               </blockquote>
 
-              {/* 4 Key Impact Metrics */}
-              <div className="mt-8 grid grid-cols-2 sm:grid-cols-4 gap-3.5">
+              {/* Refined 4-Column Stat Tiles with Top Gold Bar */}
+              <div className="mt-8 grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-4 max-w-2xl mx-auto lg:mx-0">
                 {FOUNDER_PROFILE.stats.map((s) => (
                   <div
                     key={s.label}
-                    className="bg-black/35 border border-[#F5C518]/30 rounded-2xl p-4"
+                    className="group relative overflow-hidden bg-white/[0.05] hover:bg-white/[0.09] border border-white/12 hover:border-[#F5C518]/50 rounded-2xl p-4 backdrop-blur-xs transition-all text-left"
                   >
-                    <div className="font-slab text-2xl sm:text-3xl font-extrabold text-[#FDE047]">
+                    <span className="absolute inset-x-0 top-0 h-[2px] bg-gradient-to-r from-transparent via-[#F5C518] to-transparent opacity-70 group-hover:opacity-100" />
+                    <div className="font-slab text-2xl sm:text-3xl font-extrabold text-[#FDE047] tabular-nums">
                       {s.value}
                     </div>
-                    <div className="text-[11px] sm:text-xs text-neutral-300 mt-1 font-medium leading-snug">
+                    <div className="text-[11px] text-neutral-300 mt-1 font-medium leading-snug">
                       {s.label}
                     </div>
                   </div>
                 ))}
+              </div>
+
+              {/* Hero Action Buttons */}
+              <div className="mt-8 flex flex-wrap items-center justify-center lg:justify-start gap-3.5">
+                <a
+                  href="#awards"
+                  className="btn-gold-metallic inline-flex items-center gap-2 font-extrabold text-sm sm:text-base px-7 py-3.5 rounded-full transition-transform hover:-translate-y-0.5"
+                >
+                  <Award className="w-4.5 h-4.5" />
+                  View 13 Awards &amp; Honors
+                </a>
+                <button
+                  type="button"
+                  onClick={onOpenMenu}
+                  className="inline-flex items-center gap-2 bg-white/10 hover:bg-[#9E101D] border border-white/25 hover:border-[#F5C518]/60 text-white font-bold text-sm sm:text-base px-6 py-3.5 rounded-full transition-colors cursor-pointer"
+                >
+                  Explore Menu
+                  <ArrowRight className="w-4 h-4" />
+                </button>
               </div>
             </motion.div>
           </div>
