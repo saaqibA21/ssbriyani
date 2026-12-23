@@ -69,8 +69,8 @@ export default function FounderPage({ onBackHome, onOpenMenu, onOpenBuckets }) {
         </div>
 
         <div className="w-full max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-10 xl:px-14 pt-6 pb-14 sm:pt-8 sm:pb-18 lg:py-16 relative z-10">
-          {/* Top Breadcrumb Bar */}
-          <div className="flex flex-wrap items-center justify-between gap-3 mb-8 lg:mb-10">
+          {/* Top Back Button */}
+          <div className="mb-8 lg:mb-10">
             <button
               type="button"
               onClick={onBackHome}
@@ -79,13 +79,6 @@ export default function FounderPage({ onBackHome, onOpenMenu, onOpenBuckets }) {
               <ArrowLeft className="w-4 h-4" />
               Back to Home
             </button>
-            <div className="hidden sm:inline-flex items-center gap-2 text-[11px] font-bold tracking-[0.2em] uppercase text-neutral-300">
-              <span className="w-6 h-[1px] bg-[#F5C518]/60" />
-              <span>Broadway, Chennai</span>
-              <span className="text-[#F5C518]">→</span>
-              <span>30+ Outlets</span>
-              <span className="w-6 h-[1px] bg-[#F5C518]/60" />
-            </div>
           </div>
 
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 xl:gap-16 items-center">
@@ -116,26 +109,12 @@ export default function FounderPage({ onBackHome, onOpenMenu, onOpenBuckets }) {
                     <div className="pointer-events-none absolute inset-0 ring-1 ring-inset ring-[#F5C518]/30 rounded-t-full rounded-b-[26px]" />
 
                     {/* Nameplate tucked seamlessly inside bottom vignette */}
-                    <div className="absolute inset-x-4 bottom-4 flex items-center justify-between gap-2">
-                      <span className="inline-flex items-center gap-1.5 bg-[#110B0B]/85 backdrop-blur-md border border-[#F5C518]/55 text-[#FDE047] text-[10px] sm:text-[10.5px] font-extrabold uppercase tracking-[0.16em] px-3.5 py-1.5 rounded-full shadow-lg">
+                    <div className="absolute inset-x-4 bottom-4 flex items-center justify-center">
+                      <span className="inline-flex items-center gap-1.5 bg-[#110B0B]/85 backdrop-blur-md border border-[#F5C518]/55 text-[#FDE047] text-[10px] sm:text-[10.5px] font-extrabold uppercase tracking-[0.16em] px-4 py-1.5 rounded-full shadow-lg">
                         <Award className="w-3.5 h-3.5 shrink-0" />
                         Chairman &amp; MD
                       </span>
-                      <span className="bg-[#9E101D]/90 backdrop-blur-md border border-white/25 text-white text-[10px] font-extrabold uppercase tracking-[0.14em] px-3 py-1.5 rounded-full shadow-lg">
-                        Est. 1998
-                      </span>
                     </div>
-                  </div>
-                </div>
-
-                {/* Floating side credential chip */}
-                <div className="hidden sm:flex items-center gap-2 absolute -left-5 bottom-20 bg-[#180E0E]/95 backdrop-blur-md border border-[#F5C518]/60 rounded-2xl px-3.5 py-2.5 shadow-[0_14px_32px_rgba(0,0,0,0.55)]">
-                  <span className="w-8 h-8 rounded-full bg-[#F5C518] text-[#110B0B] flex items-center justify-center shrink-0">
-                    <Award className="w-4 h-4" />
-                  </span>
-                  <div className="leading-tight">
-                    <div className="text-[11px] font-extrabold text-[#FDE047]">Honoris Causa</div>
-                    <div className="text-[10px] text-neutral-300 font-medium">PhD • Colombo</div>
                   </div>
                 </div>
               </div>
